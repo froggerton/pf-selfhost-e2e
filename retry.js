@@ -1,4 +1,4 @@
-export async function fetchWithRetry(url, attempts = 3) {
+export async function fetchWithRetry(url, attempts = 4) {
   for (let i = 0; i <= attempts; i++) {
     try {
       return await fetch(url);
