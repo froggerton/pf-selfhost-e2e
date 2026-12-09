@@ -4,7 +4,7 @@ export async function fetchWithRetry(url, attempts = 3) {
       return await fetch(url);
     } catch (error) {
       if (i === attempts) throw error;
-      await new Promise((r) => setTimeout(r, 100 * i));
+      await new Promise((r) => setTimeout(r, 100 * 2 ** i));
     }
   }
 }
