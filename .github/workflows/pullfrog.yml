@@ -31,7 +31,7 @@ jobs:
         with:
           prompt: ${{ inputs.prompt }}
         env:
-          API_URL: https://borders-roommates-officers-jessica.trycloudflare.com
+          API_URL: https://pf-selfhost-test.vercel.app
           # add at least one provider API key
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
